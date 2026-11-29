@@ -1,0 +1,6 @@
+{
+  "name": "NFCard",
+  "description": "NFC 智能卡与标签读写工具，支持公交卡余额与交易记录解析、NDEF 标签读写、APDU 指令调试与本地卡片历史管理。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

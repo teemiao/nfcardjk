@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">NFCard</string>
+    <string name="nav_scan">读卡</string>
+    <string name="nav_write">写标签</string>
+    <string name="nav_mifare">MIFARE</string>
+    <string name="nav_cards">卡包</string>
+    <string name="nav_tools">工具</string>
+
+    <string name="nfc_status_ready">NFC 感应已就绪</string>
+    <string name="nfc_status_disabled">NFC 未开启</string>
+    <string name="nfc_status_unsupported">设备无 NFC 硬件</string>
+    <string name="nfc_open_settings">前往开启 NFC</string>
+
+    <string name="scan_hero_title">贴近 NFC 卡片或标签</string>
+    <string name="scan_hero_subtitle">将实体交通卡、门禁卡或 NDEF 标签轻贴手机背部感应区，自动解析余额、交易流水与芯片底层参数</string>
+    <string name="scan_unsupported_tip">当前设备未检测到 NFC 控制器芯片。你仍可在“写标签”中构建 NDEF 报文、“卡包”查看记录，或在“工具”使用 UID 进制换算与 APDU 报文构建。</string>
+    <string name="scan_disabled_tip">系统 NFC 开关处于关闭状态，请先在系统设置中开启 NFC 后再贴卡读取。</string>
+    <string name="scan_protocols_title">支持解析协议</string>
+    <string name="scan_last_card">最近识别卡片</string>
+    <string name="scan_view_detail">查看完整详情</string>
+    <string name="scan_copy_uid">复制 UID</string>
+    <string name="scan_uid_copied">已复制 UID 到剪贴板</string>
+    <string name="scan_reading">正在与芯片通信…</string>
+
+    <string name="write_title">写入 NDEF 标签</string>
+    <string name="write_subtitle">构建标准 NFC Forum NDEF 报文并写入空白或可复写标签</string>
+    <string name="write_type_url">网址链接</string>
+    <string name="write_type_text">纯文本</string>
+    <string name="write_type_wifi">Wi-Fi 配网</string>
+    <string name="write_type_vcard">电子名片</string>
+    <string name="write_type_app">启动应用</string>
+    <string name="write_arm_button">准备贴卡写入</string>
+    <string name="write_cancel_button">取消等待写入</string>
+    <string name="write_waiting_title">等待贴近可写标签…</string>
+    <string name="write_waiting_desc">请将 NTAG / MIFARE Ultralight 等支持 NDEF 的空白标签贴近手机背部 NFC 区域，写入完成前请勿移开</string>
+    <string name="write_payload_preview">NDEF 报文实时预览</string>
+
+    <string name="cards_title">本地卡包历史</string>
+    <string name="cards_search_hint">搜索卡片名称、UID 或卡号…</string>
+    <string name="cards_empty_title">暂无刷卡记录</string>
+    <string name="cards_empty_desc">在“读卡”页面贴近任意 NFC 实体卡片后，系统会自动将解析结果安全保存在本机离线数据库中</string>
+    <string name="cards_filter_all">全部</string>
+    <string name="cards_filter_fav">已收藏</string>
+    <string name="cards_filter_transit">交通卡</string>
+    <string name="cards_filter_ndef">NDEF 标签</string>
+    <string name="cards_filter_chip">门禁/芯片</string>
+
+    <string name="detail_title">卡片详情</string>
+    <string name="detail_back">返回</string>
+    <string name="detail_edit_alias">编辑卡片备注名</string>
+    <string name="detail_delete_card">删除此卡片记录</string>
+    <string name="detail_delete_confirm_title">删除卡片记录</string>
+    <string name="detail_delete_confirm_msg">确认从本机历史中删除该卡片及其交易记录吗？此操作无法撤销。</string>
+    <string name="detail_confirm">确认</string>
+    <string name="detail_cancel">取消</string>
+    <string name="detail_save">保存</string>
+    <string name="detail_balance">电子钱包余额</string>
+    <string name="detail_transactions">历史交易流水</string>
+    <string name="detail_no_transactions">未读取到公开交易记录</string>
+    <string name="detail_ndef_records">NDEF 记录内容</string>
+    <string name="detail_chip_specs">芯片底层参数</string>
+    <string name="detail_apdu_trace">原始 APDU 通信报文</string>
+    <string name="detail_notes_label">个人备注</string>
+    <string name="detail_alias_label">自定义卡名</string>
+
+    <string name="tools_title">NFC 协议工具箱</string>
+    <string name="tools_hardware_title">本机 NFC 硬件诊断</string>
+    <string name="tools_uid_converter_title">UID 字节序与门禁卡号换算</string>
+    <string name="tools_apdu_console_title">ISO-DEP APDU 指令调试台</string>
+    <string name="tools_apdu_arm">进入贴卡执行模式</string>
+    <string name="tools_apdu_cancel">停止 APDU 监听</string>
+</resources>
